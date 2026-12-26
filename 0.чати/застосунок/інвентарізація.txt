@@ -1,0 +1,5 @@
+
+Розділ інвентаризації доступний лише в мобільному додатку Checkbox на Android та після увімкнення відповідного функціоналу службою технічної підтримки Checkbox.
+
+Інвентаризація товарів у мобільному застосунку Checkbox (Android):
+https://wiki.checkbox.ua/uk/app/mobile/android_inventory

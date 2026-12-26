@@ -1,0 +1,34 @@
+https://wiki.checkbox.ua/
+
+https://wiki.checkbox.ua/uk/portal/cashiers. Інструкція по створенню касира https://wiki.checkbox.ua/uk/portal/cashiers.
+
+------------- Реєстрація + ключі ------------------------
+https://cbx.best/c/6pl41 - заміна ключа касира.
+----------------------------------------------------------
+----------------- Еквайинг -------------------------------
+https://wiki.checkbox.ua/uk/instructions/acquiring
+
+Введення даних ЕПЗ під час продажу на сайті Checkbox: https://wiki.checkbox.ua/uk/portal/sell
+----------------------------------------------------------
+----------------- Нова пошта + Укрпошта + міст -----------------------------
+https://wiki.checkbox.ua/uk/portal/cash-registers/nova-poshta
+https://wiki.checkbox.ua/api/np - API
+
+Ознайомтесь, будь ласка, з інструкцією, як налаштувати автоматичну фіскалізацію чеків з службами доставки: https://wiki.checkbox.ua/uk/portal/cash-registers/nova-poshta
+-----------------------------------------------------------
+Чеки
+https://wiki.checkbox.ua/uk/api/nakaz_601 - засоби оплати (інтегратор або інтернет-еквайинг)
+
+https://cbx.best/c/2dujh - друк чеків
+https://wiki.checkbox.ua/uk/portal/settings/receipt_builder - конструктор чеків
+
+https://checkbox.ua/terms/ - публічна оферта.
+
+Виручка у розділі "Аналітика" не включає повернення; вона відображає все, що проходило за даний період. Для звітності чи перевірки точної суми можна сформувати Періодичний звіт, і дивитися в блок "Виручка" https://cbx.best/c/ev3ce.
+
+https://cbx.best/c/4swgg
+“rounding_mode”: не передано або передано null — заокруглення відсутнє; зі значенням ROUND_10 — заокруглення за старим алгоритмом до 10 копійок; зі значенням ROUND_50 — заокруглення за новим алгоритмом до 50 копійок.
+
+https://cbx.best/c/9j0th - передоплата
+
+https://wiki.checkbox.ua/uk/integration/1c/1%D1%81_table_instructions - інтграція з 1С
